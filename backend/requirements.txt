@@ -1,0 +1,13 @@
+# Add your backend dependencies here
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-community
+langchain-groq
+faiss-cpu
+sentence-transformers
+pypdf
+python-docx
+python-dotenv
+rank_bm25
